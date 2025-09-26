@@ -1,0 +1,337 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: gainsboro;
+}
+
+
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: orangered;
+    color: white;
+    align-items: center;
+    height: 40px;
+    font-size: 13px;
+}
+
+nav .input{
+    background-color: white;
+}
+nav input{
+    border: none;
+}
+nav ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav li {
+    list-style: none;
+    margin-left: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+nav img{
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+}
+.navp{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.navp p{
+    padding-right: 10px;
+}
+.navj{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: auto;
+    margin-top: 10px;
+}
+
+/*styling container column*/
+.container img{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+}
+.col{
+    width: 25vw;
+    margin-right: 15px;
+    align-items: center;
+}
+.bals{
+    padding-top: 2px;
+}
+.bla{
+    background-color: orangered;
+    height: 100px;
+    padding-top: 20px;
+    margin-top: 5px;
+}
+.emp{
+    background-color: white;
+    align-items: center;
+    text-align: center;
+    height: 150px;
+}
+.hei{
+    line-height: 5px;
+    font-size: 15px;
+}
+.fol{
+    background-color: white;
+    height: 80px;
+    text-align: center;
+    align-items: center;
+    line-height: 1px;
+    padding: 3px;
+    margin-top: 1px;
+}
+.fols{
+    background-color: white;
+    height: 80px;
+    text-align: center;
+    align-items: center;
+    line-height: 1px;
+    padding: 3px;
+    margin-top: 1px;
+}
+.prof{
+    background-color: white;
+    height: 40px;
+    text-align: center;
+    align-items: center;
+    line-height: 1px;
+    padding: 3px;
+    margin-top: 1px;
+}
+.suggp{
+    background-color: white;
+    margin-top: 1px;
+    align-items: center;
+    text-align: center;
+    padding-left: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.sugg{
+    background-color: white;
+    height: 40px;
+    text-align: center;
+    align-items: center;
+    line-height: 1px;
+    padding: 3px;
+    margin-top: 1px;
+    text-align: center;
+}
+.name{
+    line-height: 2px;
+    font-size: 15px;
+}
+.nam{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 13vw;
+}
+
+
+.col2{
+    width: 50vw;
+    margin-right: 15px;
+    color: rgb(66, 65, 65);
+}
+.post{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:50vw ;
+    background-color: white;
+    height: 90px;
+    padding-left: 30px;
+    padding-right:30px ;
+    border-top: 3px solid orangered;
+}
+.mat{
+    background-color: white;
+    margin-top: 10px;
+    padding: 10px;
+}
+.ing{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 10vw;
+    line-height: 2px;
+    font-size: 10px;
+    padding-top: 10px;
+}
+.ind{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 15vw;
+
+}
+.deve h2{
+    font-size: 20px;
+}
+
+.full{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 10vw;
+}
+
+.lor a{
+    text-decoration: none;
+    color: orangered;
+    display: inline;
+    margin-top: 2px;
+}
+.lang{
+    margin-top: 10px;
+}
+.lang button{
+    border-radius: 15px;
+    border: none;
+    height: 40px;
+    color: grey;
+}
+.lik{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.lik{
+    color: rgb(88, 86, 86);
+}
+.com{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 24vw;
+}
+.com p{
+    padding-right: 5px;
+}
+.cem{
+    color: gray;
+}
+.pic1{
+    position: relative;
+}
+.pic2{
+    position: relative;
+    left: -40px;
+}
+.pic3{
+     position: relative;
+     left: -75px;
+}
+.pic4{
+    position: relative;
+    left:-110px ;
+}
+.pic5{
+    position: relative;
+    left:-150;
+}
+.bbox{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 50vw;
+     border: 1px rgb(201, 199, 199) solid;
+     padding: 10px;
+}
+.box{
+    background-color: white;
+    width: 200px;
+    height: 250px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.profs{
+    border: 1px rgb(201, 199, 199) solid;
+    margin-top: 10px;
+    padding-left: 30px;
+}
+.doe{
+    line-height: 3px;
+    padding-bottom: 20px;
+}
+.post .job{
+    background-color: orangered;
+    border: none;
+    height: 30px;
+    color: white;
+    border-radius: 3px;
+}
+.post .ject{
+    border: none;
+    height: 30px;
+    border-radius: 3px;
+    color: rgb(92, 91, 91);
+}
+
+
+.col3{
+    width: 25vw;
+}
+.tracs{
+    background-color: white;
+    text-align: center;
+    height: 180px;
+    margin-top: 5px;
+    padding-top: 6px;
+}
+.trac{
+    line-height: 2px;
+}
+.trac p{
+    font-size: 15px;
+}
+.sig{
+    line-height: 1px;
+    padding-top: 5px;
+}
+.sig p{
+    font-size: 15px;
+    color: orangered;
+}
+.jobs{
+    background-color: white;
+    padding: 10px;
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+
+.ux p{
+    font-size: 11px;
+}
+.ux{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.des{
+    background-color: white;
+}
